@@ -1,0 +1,60 @@
+History|When did World War II end?|1945;1939;1918;1950|1
+History|Who was the first president of the USA?|George Washington;Abraham Lincoln;John Kennedy;Thomas Jefferson|1
+History|Where did the ancient Olympic Games originate?|Greece;Italy;Egypt;France|1
+History|Who built the pyramids of Giza?|Ancient Egyptians;Romans;Greeks;Persians|1
+History|In which year did Ukraine declare independence?|1991;1989;1995;2000|1
+History|Which ancient civilization built the Colosseum?|Romans;Greeks;Egyptians;Mayans|1
+History|Who was the first person to walk on the Moon?|Neil Armstrong;Yuri Gagarin;Buzz Aldrin;John Glenn|1
+History|Who was the first man in space?|Yuri Gagarin;Neil Armstrong;John Glenn;Alan Shepard|1
+History|In which country did the Renaissance begin?|Italy;France;Germany;England|1
+History|Which wall divided Berlin during the Cold War?|Berlin Wall;Great Wall;Hadrian's Wall;Western Wall|1
+History|Who was known as the Maid of Orleans?|Joan of Arc;Cleopatra;Queen Victoria;Marie Curie|1
+History|Which ship sank in 1912?|Titanic;Britannic;Mayflower;Santa Maria|1
+History|Who was the first emperor of Rome?|Augustus;Julius Caesar;Nero;Trajan|1
+History|Which civilization used hieroglyphs?|Ancient Egyptians;Vikings;Romans;Aztecs|1
+History|In which year did World War I end?|1918;1914;1939;1945|1
+History|Who discovered penicillin?|Alexander Fleming;Isaac Newton;Louis Pasteur;Charles Darwin|1
+History|Which city was the capital of the Byzantine Empire?|Constantinople;Athens;Rome;Alexandria|1
+History|Who was the first president of independent Ukraine?|Leonid Kravchuk;Leonid Kuchma;Viktor Yushchenko;Petro Poroshenko|1
+History|Which ancient people built Machu Picchu?|Incas;Romans;Greeks;Persians|1
+History|Who wrote the Declaration of Independence of the USA primarily?|Thomas Jefferson;George Washington;Benjamin Franklin;John Adams|1
+Geography|What is the capital of France?|Paris;London;Berlin;Rome|1
+Geography|Which is the largest ocean?|Pacific Ocean;Atlantic Ocean;Indian Ocean;Arctic Ocean|1
+Geography|Which continent is Egypt located in?|Africa;Europe;Asia;Australia|1
+Geography|What is the capital of Ukraine?|Kyiv;Odesa;Lviv;Kharkiv|1
+Geography|Which country is famous for the city of Tokyo?|Japan;China;South Korea;Thailand|1
+Geography|Which is the largest continent?|Asia;Europe;Africa;Australia|1
+Geography|Which river flows through Egypt?|Nile;Amazon;Danube;Thames|1
+Geography|What is the capital of Italy?|Rome;Madrid;Lisbon;Vienna|1
+Geography|Which country has the city of Madrid as its capital?|Spain;Portugal;Mexico;Argentina|1
+Geography|What is the highest mountain in the world above sea level?|Mount Everest;K2;Kilimanjaro;Mont Blanc|1
+Geography|Which desert is the largest hot desert?|Sahara;Gobi;Kalahari;Atacama|1
+Geography|Which country is shaped like a boot?|Italy;Greece;Norway;India|1
+Geography|What is the capital of Germany?|Berlin;Munich;Hamburg;Frankfurt|1
+Geography|Which ocean lies between Africa and Australia?|Indian Ocean;Atlantic Ocean;Pacific Ocean;Arctic Ocean|1
+Geography|On which continent is Brazil?|South America;Africa;Europe;Asia|1
+Geography|What is the capital of Canada?|Ottawa;Toronto;Vancouver;Montreal|1
+Geography|Which country has the largest population?|India;Canada;Australia;Norway|1
+Geography|Which sea is between Europe and Africa?|Mediterranean Sea;Baltic Sea;Caribbean Sea;Black Sea|1
+Geography|What is the capital of Japan?|Tokyo;Kyoto;Osaka;Hiroshima|1
+Geography|Which line divides Earth into Northern and Southern Hemispheres?|Equator;Prime Meridian;Tropic of Cancer;Arctic Circle|1
+Biology|How many legs does a spider have?|8;6;4;10|1
+Biology|Which organ pumps blood through the body?|Heart;Lungs;Brain;Stomach|1
+Biology|What do plants need for photosynthesis?|Sunlight;Plastic;Sand;Metal|1
+Biology|Which animal is a mammal?|Dolphin;Shark;Crocodile;Trout|1
+Biology|What gas do humans need to breathe?|Oxygen;Carbon dioxide;Nitrogen;Hydrogen|1
+Biology|How many chambers does a human heart have?|4;2;3;5|1
+Biology|What is the basic unit of life?|Cell;Atom;Organ;Tissue|1
+Biology|Which part of a plant absorbs water from the soil?|Roots;Leaves;Flower;Fruit|1
+Biology|What is the largest organ of the human body?|Skin;Heart;Liver;Brain|1
+Biology|Which blood cells help fight infections?|White blood cells;Red blood cells;Platelets;Plasma|1
+Biology|What do bees collect from flowers?|Nectar;Sand;Water only;Leaves|1
+Biology|Which vitamin can the body produce with sunlight?|Vitamin D;Vitamin C;Vitamin B12;Vitamin K|1
+Biology|What is the process by which plants make food?|Photosynthesis;Digestion;Respiration;Fermentation|1
+Biology|Which organ is mainly used for breathing?|Lungs;Kidneys;Stomach;Heart|1
+Biology|What is the largest mammal?|Blue whale;Elephant;Giraffe;Hippopotamus|1
+Biology|Which part of the cell contains genetic material?|Nucleus;Cell wall;Cytoplasm;Membrane|1
+Biology|How many bones are there in an adult human body, approximately?|206;106;306;406|1
+Biology|Which animal is an amphibian?|Frog;Cat;Eagle;Shark|1
+Biology|What do herbivores mainly eat?|Plants;Meat;Insects only;Fish|1
+Biology|Which planet-related term is also the name of the study of living things?|Biology;Geology;Astronomy;Physics|1
